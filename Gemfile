@@ -18,20 +18,20 @@ group :development do
   gem 'rubocop-performance', require: false
   gem 'rubocop-rake', '~> 0.7.1', require: false
   gem 'rubocop-sequel', '~> 0.4.1', require: false
-  gem 'yard', '~> 0.9.45'
+  gem 'yard', '~> 0.9.46'
 end
 
 group :test do
-  gem 'minitest', '~> 6.0'
+  gem 'minitest', '~> 6.1'
   gem 'rack-test', '~> 2.3'
 end
 
 gem 'logger', '~> 1.7'
 gem 'ostruct', '~> 0.6.3'
-gem 'puma', '~> 8.0.2'
+gem 'puma', '~> 8.1.3'
 gem 'rack-unreloader', '~> 2.1'
 gem 'rackup', '~> 2.3.1'
 gem 'rake', '~> 13.3'
-gem 'roda', '~> 3.109'
-gem 'sequel', '~> 5.109'
+gem 'roda', '~> 3.110'
+gem 'sequel', '~> 5.110'
 gem 'tilt', '~> 2.9'
