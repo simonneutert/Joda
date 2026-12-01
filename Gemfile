@@ -12,7 +12,7 @@ end
 
 group :development do
   gem 'htmlbeautifier'
-  gem 'prism', '~> 1.9'
+  gem 'prism', '~> 2.1'
   gem 'rubocop', require: false
   gem 'rubocop-minitest', require: false
   gem 'rubocop-performance', require: false
