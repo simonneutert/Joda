@@ -12,13 +12,13 @@ end
 
 group :development do
   gem 'htmlbeautifier'
-  gem 'prism', '~> 2.1'
+  gem 'prism', '~> 2.3'
   gem 'rubocop', require: false
   gem 'rubocop-minitest', require: false
   gem 'rubocop-performance', require: false
   gem 'rubocop-rake', '~> 0.7.1', require: false
   gem 'rubocop-sequel', '~> 0.4.1', require: false
-  gem 'yard', '~> 0.9.46'
+  gem 'yard', '~> 0.9.49'
 end
 
 group :test do
@@ -28,10 +28,10 @@ end
 
 gem 'logger', '~> 1.7'
 gem 'ostruct', '~> 0.6.3'
-gem 'puma', '~> 8.1.3'
+gem 'puma', '~> 8.2.1'
 gem 'rack-unreloader', '~> 2.1'
 gem 'rackup', '~> 2.3.1'
 gem 'rake', '~> 13.3'
-gem 'roda', '~> 3.110'
-gem 'sequel', '~> 5.110'
-gem 'tilt', '~> 2.9'
+gem 'roda', '~> 3.111'
+gem 'sequel', '~> 5.111'
+gem 'tilt', '~> 2.10'
